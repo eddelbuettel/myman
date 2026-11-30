@@ -1,3 +1,14 @@
+2026-11-30  Dirk Eddelbuettel  <edd@debian.org>
+
+	* README.md: Mark beginning of wave sixteen
+	* R/myman.R (read.mm): Idem
+
+	* raw/myman_2026-11-30-07-25.csv: 38 new posts aimed at Jordan
+	* raw/myman_2026-11-30-07-25.rds: Idem
+	* raw/allposts_2026-11-30-07-26.csv: Now 2447 total posts
+	* inst/myman/myman.csv: Idem
+	* raw/blocks.R: Updated processor
+
 2026-11-16  Dirk Eddelbuettel  <edd@debian.org>
 
 	* DESCRIPTION (Version, Date): [GitHub Only] Release 0.15.0
