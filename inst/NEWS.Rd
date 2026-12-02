@@ -3,6 +3,12 @@
 \newcommand{\ghpr}{\href{https://github.com/eddelbuettel/myman/pull/#1}{##1}}
 \newcommand{\ghit}{\href{https://github.com/eddelbuettel/myman/issues/#1}{##1}}
 
+\section{Changes in version 0.16.0 (2026-12-02)}{
+  \itemize{
+    \item New wave sizteen (47 posts); total is now 2458 posts
+  }
+}
+
 \section{Changes in version 0.15.0 [github only] (2026-11-16)}{
   \itemize{
     \item New wave fifteen (100 posts); total is now 2409 posts

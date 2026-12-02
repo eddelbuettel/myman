@@ -1,5 +1,11 @@
 2026-12-02  Dirk Eddelbuettel  <edd@debian.org>
 
+	* DESCRIPTION (Version, Date): Release 0.16.0
+
+ 	* README.md: Update totals to 2458
+	* R/myman.R: Idem
+	* man/myman.Rd: Rerendered
+
 	* raw/myman_2026-12-02-08-00.csv: Now 49 posts aimed at Jordan
 	* raw/myman_2026-12-02-08-00.rds: Idem
 	* raw/allposts_2026-12-02-08-01.csv: Now 2458 total posts
